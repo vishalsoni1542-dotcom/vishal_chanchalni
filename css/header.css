@@ -1,0 +1,106 @@
+header {
+    background-color: rgb(19, 8, 39);
+    display: flex;
+    justify-content: space-around;
+    height: 100px;
+    color: aliceblue;
+    font-family: Arial, Helvetica, sans-serif;
+    align-items: center;
+}
+.main_logo a{
+    text-decoration: none;
+    font-size: 45px;
+    color: rgb(155, 107, 255);
+}
+.main_logo span{
+    font-size: 30px;
+}
+
+.header_nav {
+    display: flex;
+    gap: 30px;
+}
+
+.header_nav a {
+    font-size: 20px;
+    color: rgb(186, 183, 183);
+    text-decoration: none;
+    transition: 0.2s ease;
+    border-bottom: 2px solid black;
+}
+
+.header_nav a:hover {
+    color: white;
+    border-bottom: 2px solid rgb(155, 107, 255);
+    transform: translateY(-2px);
+}
+
+.header_button button {
+    padding: 10px 15px;
+    border-radius: 25px;
+    color: white;
+    font-size: 25px;
+    background-color: black;
+    border: 2px solid rgb(155, 107, 255);
+    transition: 0.2s ease;
+    cursor: pointer;
+}
+.header_button{
+    transition: 0.2s ease;
+}
+.header_button button:hover{
+    transform: translateY(-2px);
+}
+
+.menubar{
+    display: none;
+}
+
+@media screen and (max-width: 769px) {
+    .main_logo a{
+        text-decoration: none;
+        font-size: 35px;
+        color: rgb(155, 107, 255);
+    }
+    .main_logo span{
+        font-size: 25px;
+    }
+    header{
+        height: 70px;
+    }
+    .header_nav a{
+        display:none;
+    }
+    .header_button button{
+        display: none;
+    }
+    .menubar{
+        display: block;
+        font-size: 25px;
+    }
+    
+}
+@media screen and (max-width: 426px) {
+    .main_logo a{
+        text-decoration: none;
+        font-size: 35px;
+        color: rgb(155, 107, 255);
+    }
+    .main_logo span{
+        font-size: 25px;
+    }
+    header{
+        height: 60px;
+    }
+    .header_nav a{
+        display:none;
+    }
+    .header_button button{
+        display: none;
+    }
+    .menubar{
+        display: block;
+        font-size: 25px;
+    }
+    
+}
