@@ -26,7 +26,7 @@ header {
     color: rgb(186, 183, 183);
     text-decoration: none;
     transition: 0.2s ease;
-    border-bottom: 2px solid black;
+    border-bottom: 2px solid rgb(19, 8, 39);
 }
 
 .header_nav a:hover {
@@ -50,6 +50,7 @@ header {
 }
 .header_button button:hover{
     transform: translateY(-2px);
+    box-shadow: 0px 5px 20px rgba(139,92,246,0.4);
 }
 
 .menubar{

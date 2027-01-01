@@ -1,0 +1,228 @@
+#about {
+    width: 100%;
+    min-height: 100vh;
+    background-color: #080518;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 60px 8%;
+    box-sizing: border-box;
+}
+
+.about_image {
+    width: 30%;
+    height: 550px;
+    background-color: #6324c7;
+    padding: 22px;
+    border-radius: 20px;
+    position: relative;
+}
+.about_image img {
+    width: 100%;
+    height: 505px;
+    object-fit: cover;
+    border-radius: 15px;
+    background-color: white;
+}
+.about_contant {
+    width: 50%;
+}
+.about_contant h4 {
+    background-color: #302064;
+    display: inline-block;
+    padding: 8px 20px;
+    border-radius: 30px;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+.about_contant h2 {
+    font-size: 55px;
+    line-height: 1.3;
+    margin-bottom: 20px;
+}
+.about_last_word {
+    color: #a15aff;
+}
+.about_contant > p {
+    font-size: 22px;
+    line-height: 1.8;
+    color: #d0cde0;
+    margin-bottom: 35px;
+}
+.about_icon_text {
+    display: flex;
+    gap: 30px;
+}
+.full_stack_developer,
+.continuous_learner {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    
+}
+.full_stack_developer i{
+    padding-right: 70px;
+    font-size: 42px;
+    color: #a15aff;
+}
+.continuous_learner i {
+    padding-right: 60px;
+    font-size: 42px;
+    color: #a15aff;
+}
+.full_stack_developer p,
+.continuous_learner p {
+    font-size: 22px;
+    margin: 5px 0;
+}
+.full_stack_developer p:nth-child(2),
+.continuous_learner p:nth-child(2) {
+    font-weight: bold;
+    color: white;
+}
+.full_stack_developer p:last-child{
+    color: #d0cde0;
+    padding-left: 70px;
+}
+.continuous_learner p:last-child {
+    color: #d0cde0;
+    padding-left: 60px;
+}
+
+
+
+@media screen and (max-width: 768px) {
+
+    #about {
+        flex-direction: column;
+        padding: 50px 7%;
+        text-align: center;
+        gap: 30px;
+    }
+
+    .about_image {
+        width: 65%;
+        height: 420px;
+        margin-bottom: 20px;
+    }
+
+    .about_image img {
+        height: 380px;
+    }
+
+    .about_contant {
+        width: 100%;
+    }
+
+    .about_contant h4 {
+        font-size: 18px;
+    }
+
+    .about_contant h2 {
+        font-size: 38px;
+    }
+
+    .about_contant > p {
+        font-size: 18px;
+    }
+
+    .about_icon_text {
+        justify-content: center;
+        gap: 30px;
+        flex-wrap: wrap;
+    }
+
+    .full_stack_developer,
+    .continuous_learner {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .full_stack_developer i,
+    .continuous_learner i {
+        padding-right: 0;
+        font-size: 35px;
+    }
+
+    .full_stack_developer p,
+    .continuous_learner p {
+        font-size: 18px;
+        padding-left: 0;
+    }
+
+    .web_app{
+        padding-right: 65px;
+    }
+
+    .new_skill{
+        padding-right: 55px;
+    }
+}
+
+
+@media screen and (max-width: 425px) {
+
+    #about {
+        padding: 40px 20px;
+        gap: 25px;
+    }
+
+    .about_image {
+        width: 85%;
+        height: 330px;
+        padding: 15px;
+        margin-bottom: 15px;
+    }
+
+    .about_image img {
+        height: 300px;
+    }
+
+    .about_contant {
+        width: 100%;
+    }
+
+    .about_contant h4 {
+        font-size: 15px;
+        padding: 7px 18px;
+    }
+
+    .about_contant h2 {
+        font-size: 28px;
+        line-height: 1.4;
+    }
+
+    .about_contant > p {
+        font-size: 15px;
+        line-height: 1.7;
+        text-align: left;
+    }
+
+    .about_icon_text {
+        flex-direction: column;
+        align-items: center;
+        gap: 25px;
+    }
+
+    .full_stack_developer,
+    .continuous_learner {
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .full_stack_developer i,
+    .continuous_learner i {
+        font-size: 30px;
+        padding-right: 0;
+    }
+
+    .full_stack_developer p,
+    .continuous_learner p {
+        font-size: 16px;
+        padding-left: 0;
+    }
+}

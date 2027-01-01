@@ -1,0 +1,228 @@
+#main_hero {
+    width: 100%;
+    min-height: calc(100vh - 45px);
+    background: linear-gradient(120deg, #080518, #0d0826, #100727);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 80px 5%;
+    gap: 40px;
+
+}
+
+/* HERO CONTENT */
+
+.hero_contain {
+    width: 55%;
+    color: white;
+}
+
+.hero_contain h4 {
+    display: inline-block;
+    background: #30206d;
+    color: white;
+    padding: 9px 18px;
+    border-radius: 30px;
+    font-size: 17px;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+.hero_contain h1 {
+    font-size: 90px;
+    font-weight: 800;
+    margin-bottom: 18px;
+    color: #ffffff;
+}
+
+.hero_contain h1 span {
+    color: #a855f7;
+}
+
+.hero_contain h2 {
+    font-size: 32px;
+    color: #a78bfa;
+    margin-bottom: 18px;
+    font-weight: 700;
+}
+
+.hero_contain p {
+    max-width: 650px;
+    color: #d1cde2;
+    font-size: 20px;
+    line-height: 1.7;
+    margin-bottom: 26px;
+}
+
+/* HERO BUTTONS */
+
+.hero_button {
+    display: flex;
+    align-items: center;
+    gap: 17px;
+    flex-wrap: wrap;
+}
+
+.hero_button button {
+    padding: 17px 30px;
+    border-radius: 40px;
+    border: 1px solid #8645ff;
+    background: linear-gradient(120deg, #9135ed, #5144e8);
+    color: white;
+    font-size: 19px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.hero_button button i {
+    margin-left: 7px;
+}
+
+.hero_button button:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 5px 25px #873cff70;
+}
+
+.hero_button button:nth-child(2) {
+    background: transparent;
+    border: 1px solid #8846ff;
+}
+
+.hero_button button:nth-child(2):hover {
+    background: #5724a0;
+}
+
+/* SOCIAL ICONS */
+
+.hero_icon {
+    display: flex;
+    gap: 27px;
+    margin-top: 35px;
+}
+
+.hero_icon a {
+    color: #9655ff;
+    font-size: 32px;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.hero_icon a:hover {
+    color: #ffffff;
+    transform: translateY(-5px);
+}
+
+/* PROFILE IMAGE */
+
+.hero_image {
+    width: 475px;
+    height: 475px;
+    padding: 12px;
+    border-radius: 50%;
+
+    background: linear-gradient(135deg,
+            #a020f0,
+            #7141f5,
+            #2563eb);
+
+    box-shadow: 0 0 55px #873cff35;
+    transition: 0.4s ease;
+}
+
+.hero_image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    border-radius: 50%;
+    background-color: white;
+}
+
+.hero_image:hover {
+    transform: scale(1.03);
+    box-shadow: 0 0 65px #873cff65;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    #main_hero {
+        flex-wrap: wrap;
+        justify-content: center;
+        text-align: center;
+        gap: 45px;
+    }
+
+    .hero_contain {
+        width: 100%;
+    }
+
+    .hero_contain h1 {
+        font-size: 42px;
+    }
+
+    .hero_contain h2 {
+        font-size: 25px;
+    }
+
+    .hero_contain p {
+        padding-left: 40px;
+        font-size: 16px;
+    }
+
+    .hero_button {
+        padding-right: 30px;
+        justify-content: center;
+    }
+
+    .hero_icon {
+        justify-content: center;
+    }
+
+    .hero_image {
+        width: 280px;
+        height: 280px;
+    }
+}
+
+
+@media screen and (max-width: 426px) {
+    
+    .hero_image {
+        width: 250px;
+        height: 250px;
+        margin: 0 auto;
+    }
+    
+    .hero_contain h1 {
+        font-size: 30px;
+        line-height: 1.3;
+    }
+
+    .hero_contain h2 {
+        font-size: 19px;
+        line-height: 1.4;
+    }
+
+    .hero_button {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .hero_contain p{
+        padding-right: 30px;
+    }
+    .hero_button{
+        padding-left: 30px;
+    }
+    .hero_button button {
+        padding: 12px 18px;
+        font-size: 14px;
+    }
+
+    .hero_icon i{
+        font-size: 25px;
+    }
+}
